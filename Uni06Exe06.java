@@ -19,6 +19,10 @@ double vetorReais[] = new double[numeroIndices];
 
 __ Processos:
 
+para i < vetorReais.length {
+    ler(vetorReais[i])
+}
+
 */
 
 import java.util.Scanner;
@@ -41,7 +45,7 @@ public class Uni06Exe06 {
             vetorReais[i] = sc.nextDouble();
         }
 
-        
+
         
 
 
